@@ -1,0 +1,81 @@
+{
+    "posts": [
+        {
+            "id": 1,
+            "img":"/vanjaram.jpg",
+            "fishname": "vanjaram",
+            "des":"Vanjaram is generally very goodfor health,  offering high-quality protein, Omega-3s, vitamins, and minerals that boost immunity" ,
+            "price": "₹1000"
+        },
+        {
+            "id": 2,
+            "img":"/aila-fish.jpg", 
+            "des":" Ayala fish  is excellent for health, packed with Omega-3s, h Omega-3s, vitamins, and minerals that boost immunity" ,
+            "fishname":"aila",
+            "price":"₹500"  
+            
+        },
+        {
+            "id": 3,
+            "img":"/mathi-fish.jpg",
+            "fishname": "mathi",
+            "des":" Mathi  are excellent for health, packed with omega-3s, protein, calcium, Vitamin D, and minerals, supporting   and highly nutritious " ,
+            "price": "200"
+        },
+        {
+            "id": 4,
+            "img":"/sankara-fish.jpeg",
+            "fishname": "sangara",
+            "des": "Sangara fish (Red Snapper) is very good for health, offering lean protein, omega-3s, selenium, potassium, and vitamins",
+            "price":"₹500"
+        },
+        {
+            "id": 5,
+            "img":"/sheela-fish.jpeg",
+            "fishname": "sheela",
+            "des":"Sheela fish (Barracuda/Queenfish) is considered very good for health as it's packed with high-quality protein, essential Omega-3 fatty acids",
+            "price":"₹600"
+
+        },
+        {
+            "id": 6,
+            "img":"/Koduva.jpeg",
+            "fishname":"koduva",
+            "des":" Koduva (Indian Sea Bass/Barramundi) is very good for health, packed with protein, omega-3s, vitamins, and minerals that support heart, brain, and bone" ,
+            "price": "₹2000"
+
+        },
+
+        {
+            "id": 7,
+            "img":"/carb.jpg",
+            "fishname": "crab",
+            "des":" crab is very good for health, og high-quality protein, essential minerals like zinc, copper, phosphorus, and selenium, omega-3s, and B vitamins" ,
+            "price": "150"
+        },
+        {
+            "id": 8,
+             "img":"/prawn.jpeg" ,
+             "fishname": "crab",
+             "des": " prawns are generally very good for health, offering high-quality protein, omega-3s, vitamins, and minerals all while being low in calories and fat ", 
+            "price": "150"
+
+        }
+        
+    ],
+    "comments": [
+        {
+            "id": 1,
+            "body": "Great post!",
+            "postId": 1
+        },
+        {
+            "id": 2,
+            "body": "Informative!",
+            "postId": 2
+        }
+    ],
+    "profile": {
+        "name": "Amit Kumar"
+    }
+}

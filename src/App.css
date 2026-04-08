@@ -1,0 +1,162 @@
+ *{
+   margin: 0;
+   
+  padding:0;
+        }
+
+a{
+    text-decoration: none;
+    color:white;
+}
+.container{
+    position: relative;
+    background-color: lightseagreen;
+    max-width:100%;
+    display: flex;
+    flex-direction: column;
+    
+}
+  .item{
+    
+   max-width: 100%;
+    background-color: red;
+    color:white;
+    padding: 5px;
+    margin-bottom: 8px;
+    
+  }
+
+ .logo{
+    width:20%;
+    height:2%;
+ }
+ .container-color-height{
+    background-color: green;
+    height:2px;
+
+ }
+ .container-margin{
+    margin-left:15%;
+    height:10px;
+    width:70%;
+ }
+
+img{
+    max-width:100%;
+  
+}
+.item-color{
+   background-color: yellowgreen;
+    height:100%;
+    
+
+}
+.inner-container{
+    background-color:pink;
+    width:100%;
+    height:auto;
+    position: relative;
+    margin-top:-10px;
+}
+.box{
+    background-color:brown;
+    height:30px;
+    text-align: center;
+    width:100%;
+    margin-top: 70%;
+    margin-top:15px;
+    color: white;
+    line-height: 40px;
+    
+}
+
+h1{
+    font-size:small;
+}
+.container-width{
+    background-color: lightseagreen;
+    height:15px;
+    margin-top: 20px;
+}
+  
+
+
+
+      
+          
+          
+ @media (min-width:768px){
+                   .container{
+            background-color :lightseagreen;
+            height: 30px;
+            display: flex;
+            flex-direction: row;
+            justify-content: flex-end;
+            align-items: center;
+            column-gap: 30px;
+        
+        }
+        .item{
+            width:100px;
+            height: 20px;
+            background-color:brown;
+            color:white;
+            text-align: center;
+        }
+        .container-color-padding{
+            background-color: white;
+            top:100px;
+            margin-left:5px;
+            display: flex;
+            flex-direction: row;
+            text-align: center;
+           
+        }
+
+        .container-color-height{
+            background-color:green;
+            height: 5px;
+            margin-top:100px; 
+        }
+        .container-margin{
+          
+           margin-left:10%;
+        }
+        .container-color{
+            background-color:white;
+            height:600px;  
+            margin-left: 10%;
+            margin-top: 0px;
+            align-items:center;            
+        }
+        .item-color{
+            background-color: yellowgreen;
+            height: 500px;
+            width:50%;
+        }               
+       .inner-container{
+        height: 500px;
+        width:50%;
+        margin-left:5px;
+       }
+       
+        .box{
+            background-color:brown;
+            height:50px;
+            width:98%;
+            text-align: center;
+            margin: 5px;
+            color:white;
+            line-height: 50px;   
+        }
+        .container-width{
+            background-color: lightseagreen;
+            height:40px;
+            margin-top: 30px;
+        }
+
+            
+    }  
+      
+       
+    
